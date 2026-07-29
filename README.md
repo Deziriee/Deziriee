@@ -1,5 +1,7 @@
 # 💫 About Me:
-Python Dart Programming
+Junior Software Developer | BSIT Graduate
+
+Hands-on experience developing database management systems, APIs, and cross-platform mobile apps. Driven by continuous learning and practical problem-solving.
 
 
 # 💻 Tech Stack:
